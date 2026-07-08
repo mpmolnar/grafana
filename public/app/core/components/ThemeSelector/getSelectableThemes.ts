@@ -11,6 +11,7 @@ export function getSelectableThemes() {
     'sapphiredusk',
     'tron',
     'gloom',
+    '1980',
   ];
 
   return getBuiltInThemes(allowedExtraThemes);

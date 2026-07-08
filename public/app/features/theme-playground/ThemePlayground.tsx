@@ -3,6 +3,7 @@ import { useId, useState } from 'react';
 
 import { createTheme, type GrafanaTheme2, type NewThemeOptions } from '@grafana/data';
 import { NewThemeOptionsSchema } from '@grafana/data/internal';
+import theme1980 from '@grafana/data/themes/definitions/1980.json';
 import aubergine from '@grafana/data/themes/definitions/aubergine.json';
 import debug from '@grafana/data/themes/definitions/debug.json';
 import desertbloom from '@grafana/data/themes/definitions/desertbloom.json';
@@ -52,6 +53,7 @@ const themeMap: Record<string, NewThemeOptions> = {
 };
 
 const experimentalDefinitions: Record<string, unknown> = {
+  '1980': theme1980,
   aubergine,
   debug,
   desertbloom,
